@@ -85,7 +85,6 @@ This table is the canonical in-scope repository set for governed platform analys
 |------------|----------|----------------|-------------------------------|------------------------------|---------------------------|
 | `agent-contract` | control-plane | No | No | Yes | No |
 | `platform-docs` | control-plane | No | No | Yes | No |
-| `practice-observations` | control-plane | No | No | Yes | No |
 | `airflow` | platform-service | Yes | No | Yes | No |
 | `autonomous-agent` | platform-service | Yes | No | Yes | Yes |
 | `engineering-agent` | platform-service | Yes | No | Yes | Yes |
@@ -130,21 +129,6 @@ This table is the canonical in-scope repository set for governed platform analys
 - Boundary: agent-contract does not define platform doctrine. Architectural
   authority remains with `platform-docs`; agent-contract governs agent conduct
   only, and defers to `platform-docs` where the two touch
-
-**`practice-observations`**
-- Versions the operations-practice method and reusable diagnostic units
-- Does not sequence work; the Command Center and repository issues remain the
-  work log of record
-- Does not define platform architecture; architectural authority remains with
-  `platform-docs`
-- Deploys nothing and mutates no infrastructure
-- Classified as `control-plane` because it defines an operating practice and
-  preserves reusable methods rather than implementing a workload
-- provides_reusable_capability: Yes (diagnostic methods consumed by humans and
-  agents)
-- Private because units may name internal topology, incomplete evidence, and
-  operational observations; public expression belongs in distilled studies
-  rather than direct publication of the practice repository
 
 ### Infrastructure Repositories
 
