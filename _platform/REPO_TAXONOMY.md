@@ -85,7 +85,7 @@ This table is the canonical in-scope repository set for governed platform analys
 |------------|----------|----------------|-------------------------------|------------------------------|---------------------------|
 | `agent-contract` | control-plane | No | No | Yes | No |
 | `platform-docs` | control-plane | No | No | Yes | No |
-| `practice-observations` | control-plane | No | No | Yes | No |
+| `resume-alignment` | control-plane | No | No | Yes | No |
 | `airflow` | platform-service | Yes | No | Yes | No |
 | `autonomous-agent` | platform-service | Yes | No | Yes | Yes |
 | `engineering-agent` | platform-service | Yes | No | Yes | Yes |
@@ -131,7 +131,7 @@ This table is the canonical in-scope repository set for governed platform analys
   authority remains with `platform-docs`; agent-contract governs agent conduct
   only, and defers to `platform-docs` where the two touch
 
-**`practice-observations`**
+**`resume-alignment`**
 - Versions the operations-practice method and reusable diagnostic units
 - Does not sequence work; the Command Center and repository issues remain the
   work log of record
